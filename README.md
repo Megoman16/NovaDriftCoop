@@ -6,15 +6,15 @@ This is an unofficial fan mod. You need your own copy of the game on Steam.
 
 ## Install
 
-1. Download [NovaDriftCoop-Setup.exe](https://github.com/Megoman16/NovaDriftCoop/releases/latest/download/NovaDriftCoop-Setup.exe).
-2. Close Nova Drift, open the installer and click **Install**.
-3. Start the game from Steam and press F10.
+1. Close Nova Drift and download [NovaDriftCoop-0.21.19.zip](https://github.com/Megoman16/NovaDriftCoop/releases/latest) from the latest release.
+2. Right-click the zip, choose **Extract All**, and open **Install.cmd** in the new folder.
+3. Start the game from Steam and press F10. The co-op menu should open.
 
-It finds the game, installs the mod and turns on auto-update, so you and your friend always have the same version. If you already have the mod, it brings it up to date.
+It finds the game, installs the mod and turns on auto-update, so you and your friend stay on the same version. If you already have the mod, it brings it up to date. If the mod stops loading after a game update, open `Install.cmd` again.
 
-Windows may say it doesn't recognise the installer, because it isn't signed. If you're fine with that, click **More info**, then **Run anyway**. The installer changes `NovaDrift.exe` so the game loads the mod. Auto-update checks this page for a newer version each time the game starts.
+The installer changes `NovaDrift.exe` so the game loads the mod. It's plain text, so you can read it in Notepad first. Windows may warn you, because the programs in the zip aren't signed.
 
-If the mod stops loading after a game update, open the installer and click Install again.
+You also need a recent [Visual C++ runtime](https://aka.ms/vc14/vc_redist.x64.exe) from Microsoft (x64, 14.51 or newer). The installer tells you if yours is too old.
 
 ## Features
 
@@ -23,6 +23,7 @@ If the mod stops loading after a game update, open the installer and click Insta
 - **Local play.** Player 1 on keyboard and mouse or a controller, Player 2 on a controller.
 - **Turn-based shop.** Whoever opened the shop picks first, then the other player.
 - **Revives.** When a player goes down, the other can stand in the ring to bring them back.
+- **Crash shield.** Skips known co-op errors in the game's code instead of closing the game.
 
 Online play is still new, so expect some bugs.
 
