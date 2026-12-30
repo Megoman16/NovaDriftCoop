@@ -23,7 +23,6 @@ If the mod stops loading after a game update, open the installer and click Insta
 - **Local play.** Player 1 on keyboard and mouse or a controller, Player 2 on a controller.
 - **Turn-based shop.** Whoever opened the shop picks first, then the other player.
 - **Revives.** When a player goes down, the other can stand in the ring to bring them back.
-- **Crash shield.** Skips known co-op errors in the game's code instead of closing the game.
 
 Online play is still new, so expect some bugs.
 
