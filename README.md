@@ -6,7 +6,7 @@ This is an unofficial fan mod. You need your own copy of the game on Steam.
 
 ## Install
 
-1. Close Nova Drift and download [NovaDriftCoop-0.21.24.zip](https://github.com/Megoman16/NovaDriftCoop/releases/latest) from the latest release.
+1. Close Nova Drift and download [NovaDriftCoop-0.21.25.zip](https://github.com/Megoman16/NovaDriftCoop/releases/latest) from the latest release.
 2. Right-click the zip, choose **Extract All**, and open **Install.cmd** in the new folder.
 3. Start the game from Steam and press F10. The co-op menu should open.
 
